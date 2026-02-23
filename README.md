@@ -1,4 +1,4 @@
-# EEG-Based Biometric Authentication using EEGNet 🧠🔐
+# EEG-Based Biometric Authentication System 🧠🔐
 
 ### Bachelor's Thesis in Computer Science – Grade: 110/110 cum laude
 
@@ -33,3 +33,10 @@ I conducted extensive testing to evaluate how different hyperparameters affect s
 - **Deep Learning:** PyTorch
 - **Signal Processing:** MNE-Python
 - **Metrics:** EER (Equal Error Rate), FAR (False Acceptance Rate), FRR (False Rejection Rate).
+
+## 📁 Project Documentation
+
+For a detailed explanation, please refer to the following documents:
+
+- [**Full Technical Report (Bachelor's Thesis) (PDF)**](./Thesis_Final_Report.pdf)
+- [**Thesis Presentation (PDF)**](./Thesis_Final_Presentation.pdf)
