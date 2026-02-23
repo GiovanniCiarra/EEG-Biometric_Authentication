@@ -1,0 +1,12 @@
+data:
+  root: "../BED_Dataset/RAW_PARSED"
+  fs_original: 256
+  bandpass_hz: [8, 30]
+  notch_hz: 50
+  downsample_hz: 128
+  window_sec: 2
+  overlap: 0.0
+
+preproc:
+  car: true
+  zscore: false

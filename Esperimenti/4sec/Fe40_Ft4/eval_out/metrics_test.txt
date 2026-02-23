@@ -1,0 +1,3 @@
+[TEST] AUC=0.810
+[TEST] EER=25.48%  | thr_eer≈0.268327
+[TEST] @thr_use: FAR=11.19%  FRR=47.62%  TAR=52.38%  HTER=29.40%  (thr≈0.478698)
