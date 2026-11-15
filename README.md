@@ -1,14 +1,14 @@
-# EEG-Based Biometric Authentication System 🧠🔐
+# EEG-Based Biometric Authentication System 
 
 ### Bachelor's Thesis in Computer Science – Grade: 110/110 cum laude
 
 This project explores the feasibility of using electroencephalographic (EEG) signals as a biometric trait for user authentication, leveraging the **BED (Biometrics EEG Dataset)** dataset and **Deep Learning** techniques.
 
-## 🚀 Overview
+##  Overview
 
 The system implements a authentication pipeline based on the **Resting State (Eyes Closed)** protocol. It transforms raw EEG data into robust biometric templates using a specialized Convolutional Neural Network (EEGNet).
 
-## 🛠 Methodology & Pipeline
+##  Methodology & Pipeline
 
 1. **Data Selection:** Focused on the **Resting State Eyes Closed** protocol from the BED dataset to minimize artifacts and ensure signal stability.
 2. **Signal Preprocessing**: HAPPE-like preprocessing.
@@ -20,21 +20,21 @@ The system implements a authentication pipeline based on the **Resting State (Ey
    - Decision-making is based on the cosine similarity between the stored template and incoming Session 3 samples.
    - The **Decision Threshold** was dynamically optimized based on the **Equal Error Rate (EER)**.
 
-## 🔬 Experimental Analysis
+##  Experimental Analysis
 
 I conducted extensive testing to evaluate how different hyperparameters affect system performance:
 
 - **Window Length:** Analysis of various temporal window sizes for EEG segmentation.
 - **Template Density:** Evaluated the trade-off between the number of windows used for enrollment/test vs. authentication accuracy.
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Language:** Python
 - **Deep Learning:** PyTorch
 - **Signal Processing:** MNE-Python
 - **Metrics:** EER (Equal Error Rate), FAR (False Acceptance Rate), FRR (False Rejection Rate).
 
-## 📁 Project Documentation
+##  Project Documentation
 
 For a detailed explanation, please refer to the following documents:
 
